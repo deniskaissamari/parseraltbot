@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.ati_browser_state/
+bot.db
+*.db
+*.sqlite
+*.sqlite3
+.idea/
+.vscode/
